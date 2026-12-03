@@ -139,19 +139,14 @@ The investigation demonstrates how attackers can abuse legitimate cloud identiti
 ├── 📄 README.md
 ├── 📄 LICENSE
 │
-├── 📁 report
-│   ├── 📄 M365_Monitoring_Investigation_Report.pdf
-│   └── 📄 Executive_Summary.md
+├── 📁 Report
+│   ├── 📄 IR Report_FineGalo Cloud Account Compromise.pdf
+│   └── 📄 ExecutiveSummary.md
 │
-├── 📁 evidence
-│   ├── 📄 EntraID-SignIn-Logs.md
-│   ├── 📄 EntraID-Audit-Logs.md
-│   └── 📄 M365-Audit-Logs.md
-│
-└── 📁 screenshots
-    ├── 📄 SignIn-Investigation.png
-    ├── 📄 Identity-Audit-Analysis.png
-    └── 📄 M365-Audit-Investigation.png
+└── 📁 evidence
+     └── 📄 Splunk.md
+
+
 ```
 
 ## 📚 Reference
